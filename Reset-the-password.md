@@ -1,0 +1,1 @@
+Incase you have forgotten your password, head over to http://scriptserver.mainframe8.com/wordpress_password_hasher.php and generate a new password hash, then modify your $password in your config.php file
