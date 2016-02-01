@@ -11,5 +11,5 @@ In no particular order:
 - [Misty](https://github.com/chrisfrees/Misty) - minimalist
 - [Citizen](https://github.com/psztrnk/Citizen) - includes Disqus
 - [Puddle](https://github.com/jacksondc/puddle) - demo indicates unodified version of Simple
-- [Chevrons](https://github.com/bishless/chevrons)
+- [Chevrons](https://github.com/bishless/chevrons-dropplets.git)
 - [Bink](https://github.com/benlk/bink) - in development, includes reveal.js support and custom page templates
