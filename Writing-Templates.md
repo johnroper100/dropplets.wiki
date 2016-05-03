@@ -1,4 +1,5 @@
-# In this document, how to write custom templates. This will be updated, but for now, here is the list of all functions and variables. As always, the best way to start developing templates is to adapt on of the existing ones that come installed.
+# In this document, how to write custom templates will be explained. 
+This will be updated, but for now, here is the list of all functions and variables. As always, the best way to start developing templates is to adapt on of the existing ones that come installed.
 
 ## List of Variables
 all_posts
