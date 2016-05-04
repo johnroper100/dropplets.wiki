@@ -1,3 +1,5 @@
+# Update: All themes are now included as part of Droplets
+
 ## Official Themes:
 
 - [Simple](https://github.com/Circa75/dropplets/tree/master/templates/simple), included with Dropplets
@@ -7,8 +9,7 @@
 
 In no particular order:
 
-- [Droppflat/Abr4xas](https://github.com/abr4xas/droppflat/tree/master/templates/abr4xas) - based on the [Flatby UI Toolkit](http://codepen.io/dennisschipper/details/EFwah)
-- [Misty](https://github.com/chrisfrees/Misty) - minimalist
+- [Stars](#) - Newest theme
 - [Citizen](https://github.com/psztrnk/Citizen) - includes Disqus
 - [Puddle](https://github.com/jacksondc/puddle) - demo indicates unodified version of Simple
 - [Chevrons](https://github.com/bishless/chevrons-dropplets.git)
