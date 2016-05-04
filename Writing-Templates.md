@@ -2,19 +2,19 @@
 This will be updated, but for now, here is the list of all functions and variables. As always, the best way to start developing templates is to adapt on of the existing ones that come installed.
 
 ## List of Variables
-`all_posts`\
-`blog_email`\
-`blog_image`\
-`blog_title`\
-`blog_twitter`\
-`blog_url`\
-`cache_directory`\
-`cachefile`\
-`category`\
-`content`\
-`currentpage`\
-`date_format`\
-`dropplets`\
+`all_posts`
+`blog_email`
+`blog_image`
+`blog_title`
+`blog_twitter`
+`blog_url`
+`cache_directory`
+`cachefile`
+`category`
+`content`
+`currentpage`
+`date_format`
+`dropplets`
 `error_text`
 `error_title`
 `feed_max_items`
